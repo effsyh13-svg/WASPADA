@@ -1,0 +1,44 @@
+{
+    "project": "WASPADA",
+    "model_status": "FROZEN",
+    "selected_model": "Baseline LinearSVC",
+    "representation": "Character TF-IDF",
+    "analyzer": "char_wb",
+    "ngram_range": [
+        3,
+        5
+    ],
+    "number_of_features": 16042,
+    "class_mapping": {
+        "0": "Normal",
+        "1": "Penipuan",
+        "2": "Promosi"
+    },
+    "data_split": {
+        "training": 789,
+        "validation": 162,
+        "testing": 191
+    },
+    "validation_metrics": {
+        "accuracy": 0.9753,
+        "macro_f1": 0.9711,
+        "weighted_f1": 0.9754
+    },
+    "testing_metrics": {
+        "accuracy": 0.9476,
+        "macro_f1": 0.9427,
+        "weighted_f1": 0.9475
+    },
+    "label_audit": {
+        "cases_examined": 20,
+        "ai_assisted_reviews": 9,
+        "ambiguous_cases": 1,
+        "original_labels_changed": 0,
+        "independent_human_adjudication": false
+    },
+    "model_sha256": "026fd5ae85919fb2a97088faf3c440ebe71d0a036115ed265b73eb812e5fbc41",
+    "vectorizer_sha256": "d38bd2be295083fc78ad54bc3d8ba241682991bea087efd8f235368b00551743",
+    "model_file": "WASPADA_FINAL_BASELINE_MODEL.joblib",
+    "vectorizer_file": "WASPADA_FINAL_BASELINE_VECTORIZER.joblib",
+    "frozen_at": "2026-12-13T07:02:47.389664"
+}
